@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PermutaMoz - Professores</title>
+    <style>
+        :root {
+            --retro-green: #2ecc71;
+            --retro-dark: #2c3e50;
+            --retro-beige: #f4f1ea;
+            --retro-orange: #e67e22;
+        }
+
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: var(--retro-beige);
+            color: var(--retro-dark);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            background-color: var(--retro-dark);
+            color: var(--retro-beige);
+            width: 100%;
+            padding: 20px 0;
+            text-align: center;
+            border-bottom: 5px solid var(--retro-orange);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 500px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: white;
+            border: 3px solid var(--retro-dark);
+            box-shadow: 8px 8px 0px var(--retro-dark);
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            text-transform: uppercase;
+            font-size: 1.2rem;
+            border-bottom: 2px solid var(--retro-dark);
+            padding-bottom: 10px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        select, input {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid var(--retro-dark);
+            box-sizing: border-box;
+            font-family: inherit;
+        }
+
+        button {
+            width: 100%;
+            background-color: var(--retro-green);
+            color: white;
+            padding: 15px;
+            border: 2px solid var(--retro-dark);
+            box-shadow: 4px 4px 0px var(--retro-dark);
+            font-weight: bold;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+
+        button:active {
+            box-shadow: 0px 0px 0px;
+            transform: translate(4px, 4px);
+        }
+
+        .match-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .match-item {
+            border: 1px solid var(--retro-dark);
+            padding: 10px;
+            margin-bottom: 10px;
+            background: #fff;
+        }
+
+        .badge {
+            background: var(--retro-orange);
+            color: white;
+            padding: 2px 5px;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>PERMUTA-MOZ</h1>
+    <p>Educação: Encontre seu novo destino</p>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h2>Onde você está?</h2>
+        <div class="form-group">
+            <label>Província Atual:</label>
+            <select>
+                <option>Maputo</option>
+                <option>Gaza</option>
+                <option>Inhambane</option>
+                <option>Sofala</option>
+                <option>Manica</option>
+                <option>Tete</option>
+                <option>Zambézia</option>
+                <option>Nampula</option>
+                <option>Niassa</option>
+                <option>Cabo Delgado</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Nível de Ensino:</label>
+            <select>
+                <option>Primário (EP1/EP2)</option>
+                <option>Secundário (ESG)</option>
+                <option>Técnico Profissional</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Para onde quer ir?</h2>
+        <div class="form-group">
+            <label>Província de Destino:</label>
+            <select>
+                <option>Maputo</option>
+                <option>Nampula</option>
+                <option>Zambézia</option>
+                </select>
+        </div>
+        <button onclick="alert('Buscando combinações...')">Buscar Permuta</button>
+    </div>
+
+    <div class="card">
+        <h2>Combinações Encontradas</h2>
+        <ul class="match-list">
+            <li class="match-item">
+                <strong>Prof. Arsénio J.</strong><br>
+                Zambézia <-> Maputo <br>
+                <span class="badge">Match de 90%</span>
+            </li>
+            <li class="match-item">
+                <strong>Profa. Maria S.</strong><br>
+                Tete <-> Maputo <br>
+                <span class="badge">Match de 75%</span>
+            </li>
+        </ul>
+    </div>
+</div>
+
+</body>
+</html>
